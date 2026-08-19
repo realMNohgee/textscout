@@ -1,4 +1,5 @@
 # textscout
+![CI](https://github.com/realMNohgee/textscout/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 Search across multiple text files at once. grep on steroids.
 
